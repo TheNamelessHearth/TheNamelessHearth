@@ -19,6 +19,6 @@ I plan work by calendar week, so I proposed a switch to show ISO week numbers be
 | Area | Technologies |
 | --- | --- |
 | Industrial automation | Siemens ET 200SP · PLCs · Modbus TCP |
-| Software | C# · PowerShell · JavaScript · Node.js |
+| Software | C# · PowerShell · JavaScript · Rust|
 | Self-hosting | Linux · Docker · Podman · Caddy |
 | Prototyping | ESP32 · NFC · 3D printing |
