@@ -1,6 +1,6 @@
 ![TheNamelessHearth — Automation, Software, Hardware](./assets/banner.png)
 
-## Hi, I'm TheNamelessHearth.
+## Hi,
 
 I work in industrial automation in Austria. I build tools to automate machine setup and Windows administration. At home, I run my own services and prototype electronics.
 
